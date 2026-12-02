@@ -357,6 +357,7 @@ html.cyber2{
   margin: 5px 0 5px 5px;
   font-size: .9rem;
   width: calc(100% - 4rem);
+  overflow-wrap: anywhere;
 }
 .ItemArea_ChangeBtn{
   margin: auto 3px auto 0;
