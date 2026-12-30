@@ -128,7 +128,7 @@ const UserCustom = () => {
     "ItemBuff_Attacker":"物理威力",
     "ItemBuff_Defense":"物理防御",
     "ItemBuff_MagicDefense":"魔法防御",
-    "ItemBuff_Spped": "速度",
+    "ItemBuff_Speed": "速度",
     "ItemBuff_Chant": "詠唱",
     "ItemBuff_Magical":"魔法威力",
     "ItemBuff_AttrPower":"属性攻撃",

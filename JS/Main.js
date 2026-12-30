@@ -3824,9 +3824,6 @@ const SelectionData = {
     2110: new AddEquipment("うさゾンリュック", EquipGroup.Halloween_9, {
       LongDistance: 3, Critical: 30, CSPD_Rate: 30, Resist_Darkness: 30
     }),
-    2110: new AddEquipment("うさゾンリュック", EquipGroup.Halloween_9, {
-      LongDistance: 3, Critical: 30, CSPD_Rate: 30, Resist_Darkness: 30
-    }),
     2120: new AddEquipment("死霊のヴェール", EquipGroup.Halloween_9, {
       Distance: 11, Resist_Health: 10, DEX_Rate: 9, Matigation_Rush: -8
     }),
@@ -4186,7 +4183,7 @@ const SelectionData = {
         SubWepon_Wepon: "KN", SubWeponATK: 250, SubWepon_Stable: 0,
         Distance: 1, SPD: 3, HIT_Rate: 5, Hate: -10, CSPD_Rate: 20
       }),
-    "kn16": new AddEquipment("メディカルメッサー", EquipGroup.Halloween_9, {
+    "kn19": new AddEquipment("メディカルメッサー", EquipGroup.Halloween_9, {
       SubWepon_Wepon: "KN", SubWeponATK: 295, SubWepon_Stable: 0,
       Critical: 20, Critical_Rate: 20, Special_DefBreak: 10, Resist_Health: 10
     }),
@@ -4250,7 +4247,7 @@ const SelectionData = {
       Guard_Repair: 35, Guard_Power: 25,
       MPRecovery: 10, CSPD: 300, Resist_Light: 30, Hate: 60
     }),
-    "sh7": new AddEquipment("ビーチボール盾", EquipGroup.Drop, {
+    "sh10": new AddEquipment("ビーチボール盾", EquipGroup.Drop, {
       SubWepon_Wepon: "SH", SubWeponATK: 100, SubWepon_Stable: 15,
       Guard_Repair: 40, Guard_Power: 20, MP: 300,
       Special_Future:5,Special_DefBreak:5,
@@ -6905,7 +6902,7 @@ const SelectionData = {
       Change: () => { return {} }
     }),
     mw1: new AddBuff("P:コンバージョン", {}, 10, {
-      Weopons: ["OH", "BG", "MA"],
+      Wepons: ["OH", "BG", "MA"],
       SubWepons: ["MD"],
       Root:"IsActiveConversion",
     }),
@@ -6915,7 +6912,7 @@ const SelectionData = {
       Root: "IsEnchantedBurst"
     }),
     mw3: new AddBuff("ﾃﾞｭｱﾙﾌﾞﾘﾝｶﾞｰ-旧", {}, 10, {
-      Weopons: ["OH", "BG", "MA"],
+      Wepons: ["OH", "BG", "MA"],
       SubWepons: ["MD"],
       Root:"IsDualBringer",
     }),
@@ -6975,7 +6972,7 @@ const SelectionData = {
       Wepons:["BW","BG"],
       Root: "IsFocus",
       Change: () => SelectionData.SelfBuff["hunter5-1"].Base,
-      Repacer: (Refs) => {
+      Replacer: (Refs) => {
         const result = {
           LongDistance: Math.floor((Refs.OtherInfo.IsFocus ?? 0) / 2)
         }
@@ -8068,19 +8065,19 @@ const SelectionData = {
         Base: new MagicSkill(600, 760, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 120 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+120"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+120"
       },
       Second: {
         Base: new MagicSkill(600, 760, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 120 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+120"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+120"
       },
       Therd: {
         Base: new MagicSkill(600, 760, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 120 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+120"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+120"
       },
     },
     "Magic-5-10-2": {
@@ -8094,7 +8091,7 @@ const SelectionData = {
         Base: new MagicSkill(600, 800, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 200 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
       },
     },
     "Magic-5-10-3": {
@@ -8108,31 +8105,31 @@ const SelectionData = {
         Base: new MagicSkill(600, 800, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 200 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
       },
       Second: {
         Base: new MagicSkill(600, 800, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 200 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
       },
       Therd: {
         Base: new MagicSkill(600, 800, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 200 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
       },
       Fourth: {
         Base: new MagicSkill(600, 800, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 200 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
       },
       Fifth: {
         Base: new MagicSkill(600, 800, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 200 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+200"
       },
     },
     "Magic-5-10-4": {
@@ -8146,7 +8143,7 @@ const SelectionData = {
         Base: new MagicSkill(1200, 900, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 400 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
       },
     },
     "Magic-5-10-5": {
@@ -8160,31 +8157,31 @@ const SelectionData = {
         Base: new MagicSkill(1200, 900, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 400 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
       },
       Second: {
         Base: new MagicSkill(1200, 900, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 400 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
       },
       Therd: {
         Base: new MagicSkill(1200, 900, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 400 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
       },
       Fourth: {
         Base: new MagicSkill(1200, 900, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 400 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
       },
       Fifth: {
         Base: new MagicSkill(1200, 900, 12, true),
         Power: Refs => Refs.OtherInfo.Wepon === "SF" ? Refs.Status.INT : 0,
         Fixed: Refs => (Refs.OtherInfo.Wepon === "MD") ? 400 : 0,
-        Effetc:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
+        Effect:"杖装備時：威力+基礎INT%\n魔道具装備時：固定値+400"
       },
     },
     "Magic-5-10-6-Edit": {
@@ -8216,7 +8213,7 @@ const SelectionData = {
           const Rate = (Refs.OtherInfo.Wepon === "MD") ? 3 : 1;
           return Ch * Rate;
         },
-        Effetc:"杖装備時：威力+基礎INT%"
+        Effect:"杖装備時：威力+基礎INT%"
       },
       Second: {
         Base: new MagicSkill(0, 0, 12, true),
@@ -8242,7 +8239,7 @@ const SelectionData = {
           const Rate = (Refs.OtherInfo.Wepon === "MD") ? 3 : 1;
           return 700 + Ch * Rate;
         },
-        Effetc:"杖装備時：威力+基礎INT%"
+        Effect:"杖装備時：威力+基礎INT%"
       },
       Therd: {
         Base: new MagicSkill(0, 0, 12, true),
@@ -8268,7 +8265,7 @@ const SelectionData = {
           const Rate = (Refs.OtherInfo.Wepon === "MD") ? 3 : 1;
           return 700 + Ch * Rate;
         },
-        Effetc:"杖装備時：威力+基礎INT%"
+        Effect:"杖装備時：威力+基礎INT%"
       },
       Fourth: {
         Base: new MagicSkill(0, 0, 12, true),
@@ -8294,7 +8291,7 @@ const SelectionData = {
           const Rate = (Refs.OtherInfo.Wepon === "MD") ? 3 : 1;
           return 700 + Ch * Rate;
         },
-        Effetc:"杖装備時：威力+基礎INT%"
+        Effect:"杖装備時：威力+基礎INT%"
       },
       Fifth: {
         Base: new MagicSkill(0, 0, 12, true),
@@ -8319,7 +8316,7 @@ const SelectionData = {
           const Rate = (Refs.OtherInfo.Wepon === "MD") ? 3 : 1;
           return 700 + Ch * Rate;
         },
-        Effetc:"杖装備時：基礎威力+INT%"
+        Effect:"杖装備時：基礎威力+INT%"
       },
     },
     "Magic-5-20-1": {
@@ -9294,7 +9291,7 @@ const SelectionData = {
         Base: new PhysicsSkill(700, 200, 6, true),
         Power: Refs => [Refs.OtherInfo.Wepon, Refs.OtherInfo.SubWepon].includes("MA") ? 200 + Refs.Status.AGI * 2 : 0,
         Fixed: Refs => [Refs.OtherInfo.Wepon, Refs.OtherInfo.SubWepon].includes("MA") ? 200 : 0,
-        Effetc:"手甲装備時：威力+200% + 基礎AGI×2% 固定値+200"
+        Effect:"手甲装備時：威力+200% + 基礎AGI×2% 固定値+200"
       }
     },
     "Martial-4-10": {
