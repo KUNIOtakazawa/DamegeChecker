@@ -4845,6 +4845,12 @@ const SelectionData = {
         ATK_Rate: 13, HIT_Rate: 6, SPD: 6, Avoid_Repair: 6,
         Resist_Aqua: -18
       }),
+      235: new SelectorBase("フビットwithP&P", {
+        Distance: 7, HP: 4e3,
+        SwordPower_Rate: 7, MP: -150,
+        Resist_Fire: 10, Resist_Aqua: 10,
+        Resist_Wind: 10, Resist_Ground: 15
+      }),
       100: new SelectorBase("星の魔導士",
         { MATK_Rate: 9, CSPD_Rate: 9, Special_Future: 9 }),
       "100dif1": new SelectorBase("星の魔導士(杖装備)",
@@ -19474,6 +19480,6 @@ const RepairMissData = async () => {
 const Js_Archive = "./Archive.min.js?ver=1.61";
 const Js_LocalSave = "./LocalSave.min.js?ver1.0.3";
 const Js_Ref = "./SkillReference.min.js?ver=1.33";
-const Js_AtherSys = "./AnotherSys.min.js?ver=1.31";
-const LatestVersion = "1.27.7.1";
+const Js_AtherSys = "./AnotherSys.min.js?ver=1.31.1";
+const LatestVersion = "1.27.8.0";
 const ErrDescriptions = [];

@@ -1583,6 +1583,11 @@ const UpdateArchives = [
             "ブラン(ノーマル)"
         ])
     ]),
+    new Update("2026/12/30", "1.27.8.0", [
+        new Update_Crystal([
+            "フビットwithP&P(アクセサリー)"
+        ])
+    ])
 ];
 
 /**更新履歴を表示する。 */
